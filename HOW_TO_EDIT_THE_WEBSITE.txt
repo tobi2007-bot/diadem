@@ -1,0 +1,22 @@
+HOW TO EDIT THE WEBSITE (no coding needed)
+==========================================
+1. Start the server (inside the "server" folder:  node server.js) and open  /admin/admin.html
+2. Sign in, then click  "Website Content"  in the left menu.
+3. Open any section, change the text / icons / photos, and press  "Save changes".
+   The change is live on the website immediately.
+
+What you can edit in "Website Content":
+  - Contact & business details (phone, WhatsApp, email, address, hours, social links, footer text, map)
+  - Home banner: heading, text, buttons, two tiles, background photos
+  - Trust bar, About, Product range, Services, Health tips, FAQ, Careers bar
+  - Headings of the Team, Media, Reviews and Contact sections
+  - The whole Supermarket page (name, photos, hours, aisles...)
+  - The title banners of the Careers, News, Reviews and Consultation pages
+
+Managed in their own menus (also in the admin):
+  Staff -> the team list      Media Center -> news, announcements, gallery, videos
+  Testimonials -> reviews     Job Openings -> careers list
+
+Tips:
+  - Put *stars* around words in a heading to highlight them in red, e.g.  Our *product range*
+  - "Reset this section to default" brings back the original wording for that section.
